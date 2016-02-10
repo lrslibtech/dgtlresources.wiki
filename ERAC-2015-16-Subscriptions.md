@@ -1,4 +1,4 @@
-Surrey Schools Digital Resources (2015-2016) 
+# Surrey Schools Digital Resources (2015-2016) 
 
 Discovery Education Canada      Gr. K-12
 	
@@ -6,7 +6,7 @@ Learn360		        Gr. K-12
 
 LearnNowBC EDMARK House         Gr. PreK-2
 
-### EBSCO 
+## EBSCO 
 Elementary Mini suite           Gr. 4-7
 * Primary Search		
 * Middle Search		
@@ -26,7 +26,7 @@ Advanced Suite		         Gr. 8-12
 
 Encyclopedia of BC		 Gr. K-12
 
-### Gale in Context Series	 Gr. 8-12
+## Gale in Context Series	 Gr. 8-12
 * Global Issues in Context		
 * Science in Context	New	
 * Canada in Context	New	
@@ -37,7 +37,7 @@ MediaSmarts
 
 My BluePrint Canadian Post-Secondary and Occupational Databse	New	Gr. 10-12
 
-# World Book		
+## World Book		
 * WB Early World of Learning		Gr. K-2
 * National Geographic Kids	New	Gr. K-2
 * WB Science Power	        New	Gr. 3-7
