@@ -1,6 +1,6 @@
 ### Surrey Schools Digital Resources (2015-2016) 
 
-Discovery Education Canada      Gr. K-12
+[Discovery Education Canada](https://surreyschools.discoveryeducation.ca)      Gr. K-12
 	
 Learn360		        Gr. K-12
 
