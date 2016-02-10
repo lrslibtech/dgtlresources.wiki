@@ -2,13 +2,13 @@
 
 [Discovery Education Canada](https://surreyschools.discoveryeducation.ca)      Gr. K-12
 	
-Learn360		        Gr. K-12
+[Learn360](http://www.learn360.com)		        Gr. K-12
 
-LearnNowBC EDMARK House         Gr. PreK-2
+[LearnNowBC EDMARK House](http://learnnowbc.ca/LearningCentre/)         Gr. PreK-2
 
 EBSCO 
 Elementary Mini suite           Gr. 4-7
-* Primary Search		
+* [Primary Search](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=prh)		
 * Middle Search		
 * Novelist K-8 Plus	
 Secondary Mini-suite		Gr. 8-12
