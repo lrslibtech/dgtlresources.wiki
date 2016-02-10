@@ -1,13 +1,14 @@
 New this year the Education Resource Consortium has sorted Resources by grade suitability
-		
-WB Early World of Learning		Gr. K-2
-National Geographic Kids	New	Gr. K-2
-WB Science Power	        New	Gr. 3-7
-MediaSmarts Passport to the Internet	Gr. 4-7
-WB Online Reference Centre		Gr. 3-9
-Kids/Student/Advanced Encylopedia		
-WB Discover		
-WB Decouverte (French)		
+
+World Book		
+* WB Early World of Learning		Gr. K-2
+* National Geographic Kids	New	Gr. K-2
+* WB Science Power	        New	Gr. 3-7
+* MediaSmarts Passport to the Internet	Gr. 4-7
+* WB Online Reference Centre		Gr. 3-9
+* Kids/Student/Advanced Encylopedia		
+* WB Discover		
+* WB Decouverte (French)		
 		
 EBSCO Elementary Mini suite		Gr. 4-7
 * Primary Search		
