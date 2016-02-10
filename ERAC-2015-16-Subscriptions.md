@@ -27,9 +27,10 @@ My BluePrint Canadian Post-Secondary and Occupational Databse	New	Gr. 10-12
 		
 **Extras** 				
 Learn360		        Gr. K-12
-Media Smart's MyWorld		Gr. 8-12
-EBSCO Special Offer		Gr. 8-12
 
+Media Smart's MyWorld		Gr. 8-12
+
+EBSCO Special Offer		Gr. 8-12
 * Literary Reference Centre		
 * Poetry & Short Story Reference		
 * Canadian Literary Reference Centre		
