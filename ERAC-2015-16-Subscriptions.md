@@ -9,27 +9,34 @@
 EBSCO 
 Elementary Mini suite           Gr. 4-7
 * [Primary Search](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=prh)		
-* Middle Search		
-* Novelist K-8 Plus	
+* [Middle Search](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=mih)		
+* [Novelist K-8 Plus](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=novpk8)	
 Secondary Mini-suite		Gr. 8-12
-* Masterfile Premier		
-* Canadian Reference Centre		
-* Consumer Health Complete
+* [Masterfile Premier](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=ehost)	
+* [Canadian Reference Centre](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=ehost)		
+* [Consumer Health Complete](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=chc)
 Advanced Suite		         Gr. 8-12
-* Literary Reference Centre		
-* Poetry & Short Story Reference		
-* Canadian Literary Reference Centre		
-* Professional Development Collection		
-* Novelist Plus		
-* Academic Search Premier		
-* Canadian Points of View		
+* [Literary Reference Centre](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=lrc)		
+* [Poetry & Short Story Reference](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=prc)		
+* [Canadian Literary Reference Centre](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=cjh)		
+* [Professional Development Collection](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=trh)		
+* [Novelist Plus](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=novplus)		
+* [Academic Search Premier](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=aph)		
+* [Canadian Points of View](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=cpov)		
 
-Encyclopedia of BC		 Gr. K-12
+[Encyclopedia of BC](http://knowbc.com)		 Gr. K-12
 
 Gale in Context Series	 Gr. 8-12
-* Global Issues in Context		
-* Science in Context	New	
-* Canada in Context	New	
+* [Global Issues in Context](http://infotrac.galegroup.com/itweb/36sbo?db=GIC)		
+* [Science in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=SCIC)
+* [Canada in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)
+* [Canada in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)
+* [Canada in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)
+
+Gale
+[National Geographic Kids	New](http://infotrac.galegroup.com/itweb/36sbo?db=NGMK)	Gr. K-2
+[GREENR](http://infotrac.galegroup.com/itweb/36sbo?db=GRNR)	
+[Virtual Reference Library](http://infotrac.galegroup.com/itweb/36sbo?db=GVRL-0)	
 
 MediaSmarts 
 * Passport to the Internet Gr. 4-7
@@ -39,7 +46,6 @@ My BluePrint Canadian Post-Secondary and Occupational Databse	New	Gr. 10-12
 
 World Book		
 * WB Early World of Learning		Gr. K-2
-* National Geographic Kids	New	Gr. K-2
 * WB Science Power	        New	Gr. 3-7
 WB Online Reference Centre		Gr. 3-9
 * Kids/Student/Advanced Encylopedia		
