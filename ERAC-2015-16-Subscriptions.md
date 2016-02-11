@@ -29,6 +29,8 @@ Advanced Suite		         Gr. 8-12
 
 [Encyclopedia of BC](http://knowbc.com)		 Gr. K-12
 
+FollettShelf eBooks 
+
 Gale in Context Series	 Gr. 8-12
 * [Global Issues in Context](http://infotrac.galegroup.com/itweb/36sbo?db=GIC)		
 * [Science in Context	](http://infotrac.galegroup.com/itweb/36sbo?db=SCIC)New
@@ -46,6 +48,10 @@ MediaSmarts
 * [MyWorld](http://mnet.hypernet.ca/e/)		         Gr. 8-12
 
 [My BluePrint Canadian Post-Secondary and Occupational Database](http://www.myblueprint.ca/sd36)	New	Gr. 10-12
+
+Saunders/Weigl tab*vue eBooks
+* English Collection
+* French Collection
 
 World Book		
 * [WB Early World of Learning](http://www.worldbookonline.com/ewol/home?subacct=CD27292)		Gr. K-2
