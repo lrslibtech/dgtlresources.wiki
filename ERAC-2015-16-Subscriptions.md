@@ -7,14 +7,17 @@
 [LearnNowBC EDMARK House](http://learnnowbc.ca/LearningCentre/)         Gr. PreK-2
 
 EBSCO 
+
 Elementary Mini suite           Gr. 4-7
 * [Primary Search](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=prh)		
 * [Middle Search](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=mih)		
-* [Novelist K-8 Plus](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=novpk8)	
+* [Novelist K-8 Plus](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=novpk8)
+	
 Secondary Mini-suite		Gr. 8-12
 * [Masterfile Premier](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=ehost)	
 * [Canadian Reference Centre](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=ehost)		
 * [Consumer Health Complete](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=chc)
+
 Advanced Suite		         Gr. 8-12
 * [Literary Reference Centre](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=lrc)		
 * [Poetry & Short Story Reference](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=prc)		
@@ -34,15 +37,15 @@ Gale in Context Series	 Gr. 8-12
 * [Canada in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)
 
 Gale
-[National Geographic Kids	New](http://infotrac.galegroup.com/itweb/36sbo?db=NGMK)	Gr. K-2
-[GREENR](http://infotrac.galegroup.com/itweb/36sbo?db=GRNR)	
-[Virtual Reference Library](http://infotrac.galegroup.com/itweb/36sbo?db=GVRL-0)	
+* [National Geographic Kids	New](http://infotrac.galegroup.com/itweb/36sbo?db=NGMK)	Gr. K-2
+* [GREENR](http://infotrac.galegroup.com/itweb/36sbo?db=GRNR)	
+* [Virtual Reference Library](http://infotrac.galegroup.com/itweb/36sbo?db=GVRL-0)	
 
 MediaSmarts 
-* Passport to the Internet Gr. 4-7
+* Passport to the Internet       Gr. 4-7
 * MyWorld		         Gr. 8-12
 
-My BluePrint Canadian Post-Secondary and Occupational Databse	New	Gr. 10-12
+My BluePrint Canadian Post-Secondary and Occupational Database	New	Gr. 10-12
 
 World Book		
 * WB Early World of Learning		Gr. K-2
