@@ -31,21 +31,21 @@ Advanced Suite		         Gr. 8-12
 
 Gale in Context Series	 Gr. 8-12
 * [Global Issues in Context](http://infotrac.galegroup.com/itweb/36sbo?db=GIC)		
-* [Science in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=SCIC)
-* [Canada in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)
-* [Canada in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)
-* [Canada in Context	New](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)
+* [Science in Context	](http://infotrac.galegroup.com/itweb/36sbo?db=SCIC)New
+* [Canada in Context	](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)New
+* [Canada in Context	](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)New
+* [Canada in Context	](http://infotrac.galegroup.com/itweb/36sbo?db=CIC)New
 
 Gale
 * [National Geographic Kids	New](http://infotrac.galegroup.com/itweb/36sbo?db=NGMK)	Gr. K-2
-* [GREENR](http://infotrac.galegroup.com/itweb/36sbo?db=GRNR)	
-* [Virtual Reference Library](http://infotrac.galegroup.com/itweb/36sbo?db=GVRL-0)	
+* [GREENR](http://infotrac.galegroup.com/itweb/36sbo?db=GRNR)	Gr. 8-12
+* [Virtual Reference Library](http://infotrac.galegroup.com/itweb/36sbo?db=GVRL-0)	Gr. 8-12
 
 MediaSmarts 
-* Passport to the Internet       Gr. 4-7
-* MyWorld		         Gr. 8-12
+* [Passport to the Internet](http://mnet.hypernet.ca/e/)       Gr. 4-7
+* [MyWorld](http://mnet.hypernet.ca/e/)		         Gr. 8-12
 
-My BluePrint Canadian Post-Secondary and Occupational Database	New	Gr. 10-12
+[My BluePrint Canadian Post-Secondary and Occupational Database](http://www.myblueprint.ca/sd36)	New	Gr. 10-12
 
 World Book		
 * WB Early World of Learning		Gr. K-2
