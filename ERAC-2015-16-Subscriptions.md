@@ -48,9 +48,12 @@ MediaSmarts
 [My BluePrint Canadian Post-Secondary and Occupational Database](http://www.myblueprint.ca/sd36)	New	Gr. 10-12
 
 World Book		
-* WB Early World of Learning		Gr. K-2
-* WB Science Power	        New	Gr. 3-7
+* [WB Early World of Learning](http://www.worldbookonline.com/ewol/home?subacct=CD27292)		Gr. K-2
+* [WB Science Power](http://www.worldbookonline.com/sciencepower/home?subacct=CD32643)	        New	Gr. 3-7
+
 WB Online Reference Centre		Gr. 3-9
-* Kids/Student/Advanced Encylopedia		
-* WB Discover		
-* WB Decouverte (French)	
+* [Kids Encylopedia](http://www.worldbookonline.com/kids/home?subacct=CD27292)		
+* [Student Encylopedia](http://www.worldbookonline.com/student/home?subacct=CD27292)
+* [Advanced Encylopedia](http://www.worldbookonline.com/advanced/home?subacct=CD27292)
+* [WB Discover]	(http://www.worldbookonline.com/wbdiscover/home?subacct=CD27292)	
+* [WB Decouverte (French)]()	
