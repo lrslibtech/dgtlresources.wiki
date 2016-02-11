@@ -6,19 +6,17 @@
 
 [LearnNowBC EDMARK House](http://learnnowbc.ca/LearningCentre/)         Gr. PreK-2
 
-EBSCO 
-
-Elementary Mini suite           Gr. 4-7
+EBSCO Elementary Mini suite           Gr. 4-7
 * [Primary Search](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=prh)		
 * [Middle Search](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=mih)		
 * [Novelist K-8 Plus](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=novpk8)
 	
-Secondary Mini-suite		Gr. 8-12
+EBSCO Secondary Mini-suite		Gr. 8-12
 * [Masterfile Premier](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=ehost)	
 * [Canadian Reference Centre](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=ehost)		
 * [Consumer Health Complete](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=chc)
 
-Advanced Suite		         Gr. 8-12
+EBSCO Advanced Suite		         Gr. 8-12
 * [Literary Reference Centre](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=lrc)		
 * [Poetry & Short Story Reference](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=prc)		
 * [Canadian Literary Reference Centre](http://search.ebscohost.com/login.aspx?authtype=ip,uid&profile=cjh)		
@@ -29,7 +27,7 @@ Advanced Suite		         Gr. 8-12
 
 [Encyclopedia of BC](http://knowbc.com)		 Gr. K-12
 
-FollettShelf eBooks 
+[FollettShelf eBooks](www.gofollett.com)
 
 Gale in Context Series	 Gr. 8-12
 * [Global Issues in Context](http://infotrac.galegroup.com/itweb/36sbo?db=GIC)		
@@ -50,8 +48,10 @@ MediaSmarts
 [My BluePrint Canadian Post-Secondary and Occupational Database](http://www.myblueprint.ca/sd36)	New	Gr. 10-12
 
 Saunders/Weigl tab*vue eBooks
-* English Collection
-* French Collection
+* [English Collection](http://tabvue.com/library-access/?authkey=2ab6a222786)
+* [French Collection](http://tabvue.com/library-access/?authkey=73669223109)
+
+[TumbleBooks Tumble Book Library](http://www.tumblebooks.com/library/auto_login.asp?U=SD36-BC&p=SD36)  Gr.K-6
 
 World Book		
 * [WB Early World of Learning](http://www.worldbookonline.com/ewol/home?subacct=CD27292)		Gr. K-2
