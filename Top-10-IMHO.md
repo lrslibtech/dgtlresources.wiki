@@ -8,7 +8,7 @@ TOP 10 Digital Resources for Surrey Students and Teachers (and Parents)
 
 [7. World Book Student Encyclopedia]() - reference
 
-[6. (Tie) Global Issues in Context]() and [Canadian Points of View] - debating reference
+[6. (Tie) Global Issues in Context]() and [Canadian Points of View]() - debating reference
 
 [5. L'Encyclopedie Decouverte]() - French language encylcopedia
 
