@@ -1,10 +1,10 @@
 TOP 10 Digital Resources for Surrey Students and Teachers (and Parents)
 
-- 10. EBSCO Explora - database
+- [10. EBSCO Explora - database]
 
 -  9. Consumer Health Complete - medical reference
 
--  8. Novelist - literary/readalike reference
+-  [8. Novelist - literary/readalike reference]
 
 -  7. World Book Student Encyclopedia
 
